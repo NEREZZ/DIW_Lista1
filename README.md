@@ -1,23 +1,37 @@
-# Pedro Neres - 906617
+# Trabalho Prático de Git e GitHub - PUC Minas
 
-## Curriculum Vitae - Site
+Este repositório contém o desenvolvimento de uma home-page responsiva, explorando o uso de Git, GitHub, CSS nativo e o framework Bootstrap.
 
-Este repositório contém o site do meu currículo vitae (CV) desenvolvido com HTML e CSS.
-
-### Informações do aluno
+## Dados do Aluno
 - **Nome:** Pedro Neres
-- **Matrícula:** 906617
+- **Curso:** Engenharia da Computação
+- **Instituição:** Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
+- **Data:** Abril de 2026
 
-### Screenshot do site
+## Descrição do Projeto
+O objetivo deste trabalho foi desenvolver uma página pessoal (CV/Home-page) em duas fases principais:
+1. **Versão 1.0 (CSS Puro):** Focada no uso de Flexbox, CSS Grid e Media Queries para garantir a responsividade sem o uso de frameworks.
+2. **Versão 2.0 (Bootstrap):** Refatoração da página utilizando o framework Bootstrap para simplificar o layout e a responsividade através de seu sistema de grid e componentes.
 
-![Captura de tela do site do currículo](public/foto_perfil.png)
+## Capturas de Tela
 
-### Tecnologias utilizadas
-- HTML5
-- CSS3
-- Git
+### Versão 1.0 - Responsividade com CSS Puro
+![Screenshot CSS Puro](screenshots/v1_css_puro.png)
+*(Nota: Substitua este arquivo na pasta screenshots/v1_css_puro.png para visualizar o print real)*
 
-### Estrutura do projeto
-- `public/index.html` - Página principal do currículo
-- `public/style.css` - Arquivo de estilos
-- `public/foto_perfil.png` - Imagem do perfil
+### Versão 2.0 - Responsividade com Bootstrap
+![Screenshot Bootstrap](screenshots/v2_bootstrap.png)
+*(Nota: Substitua este arquivo na pasta screenshots/v2_bootstrap.png para visualizar o print real)*
+
+## Estrutura do Repositório
+- `index.html`: Página principal do projeto.
+- `css/style.css`: Estilos customizados.
+- `images/`: Recursos de imagem e ícones.
+- `screenshots/`: Local sugerido para armazenar os prints das versões.
+
+## Tags do Projeto
+- `v1.0`: Versão responsiva com CSS Puro.
+- `v2.0`: Versão responsiva com Bootstrap.
+
+---
+Trabalho realizado para a disciplina de Desenvolvimento Web.
